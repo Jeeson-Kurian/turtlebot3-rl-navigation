@@ -1,7 +1,5 @@
 # TurtleBot3 navigation with reinforcement learning: DQN vs DDPG
 
-> **How this was built:** Built with AI pair-programming (Claude Code). Architecture, design decisions and testing are my own. — Jeeson Kurian
-
 ![tests](https://github.com/Jeeson-Kurian/turtlebot3-rl-navigation/actions/workflows/tests.yml/badge.svg)
 
 Can a TurtleBot3 learn to drive to a goal and avoid obstacles using nothing but its lidar and the direction to the goal? This repo trains two agents on that task and compares them:
